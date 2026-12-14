@@ -1,7 +1,7 @@
 ---
 tweetId: '2092266400773525571'
 url: https://x.com/Duane1024/status/2092266400773525571
-featured: true
+featured: false
 order: 3
 published: 2026-08-25T15:02:37Z
 quoted:

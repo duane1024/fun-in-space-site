@@ -2,7 +2,7 @@
 tweetId: '2097426834606481877'
 url: https://x.com/Duane1024/status/2097426834606481877
 featured: true
-order: 2
+order: 5
 published: 2026-09-08T20:48:20Z
 quoted:
   kind: "quote"

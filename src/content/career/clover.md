@@ -4,11 +4,13 @@ icon: /icons/sites/clover-card.jpg
 siteUrl: https://clover.com/
 role: Vice President of Engineering
 timeframe: 2013–2018
-summary: Led engineering in the point-of-sale and payments space across device software, backend services, and platform architecture for secure, high-availability transaction systems.
+summary: "Took Clover from a magnetic-stripe countertop POS to secure EMV, contactless and PIN devices certified in multiple countries, leading 65 engineers across four sites on a platform of 500K+ devices."
 highlights:
-  - Led large distributed engineering teams of 65+ across multiple regions.
-  - Directed software spanning payments devices, backend services, and platform systems.
-  - Helped scale platform operations across the U.S., LATAM, and EMEA.
+  - "Built the weekend Apple Pay NFC prototype and drove the launch path for Clover Station."
+  - "Led Clover Mobile and Mini to market: Android payment app, EMV kernel and firmware integration, secure PIN entry, PCI PTS and Mastercard TQM certification."
+  - "Helped deliver TR-34 remote key injection so devices could ship before their acquiring bank was known."
+  - "Isolated payment authorization into redundant services so merchants kept taking payments during wider outages."
+  - "Took the platform international: the UK, Ireland, Germany, Austria and Argentina; later rebuilt the low-level payment flow for Brazil (ABECS, SiTef)."
 featured: true
 order: 1
 ---
