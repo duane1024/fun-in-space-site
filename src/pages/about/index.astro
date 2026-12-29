@@ -1,6 +1,5 @@
 ---
 import Section from '../../components/Section.astro';
-import { site } from '../../data/site';
 import Layout from '../../layouts/Layout.astro';
 
 ---
@@ -23,14 +22,6 @@ import Layout from '../../layouts/Layout.astro';
       <p>
         He writes about software, tools, AI, systems design, and the occasional technological absurdity. These days, his main public outposts are this site, Substack, and <a href="https://x.com/Duane1024">@Duane1024</a>.
       </p>
-    </div>
-  </Section>
-
-  <Section title="The longer version">
-    <div class="stack">
-      <p>{site.hero.longVersion.map((segment) => (
-        typeof segment === 'string' ? segment : <a href={segment.href}>{segment.text}</a>
-      ))}</p>
     </div>
   </Section>
 </Layout>
