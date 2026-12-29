@@ -12,7 +12,7 @@ export const site = {
   ],
   social: {
     x: 'https://x.com/Duane1024',
-    substack: 'https://atlascdt.substack.com',
+    substack: 'https://duane1024.substack.com',
     linkedin: 'https://www.linkedin.com/in/duane1024/',
     sancho: 'https://asksancho.ai',
     github: 'https://github.com/duane1024',
