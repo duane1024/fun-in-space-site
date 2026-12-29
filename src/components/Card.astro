@@ -4,13 +4,15 @@ interface Props {
   subtitle?: string;
   body: string;
   icon?: string;
+  image?: string;
+  imageAlt?: string;
   links?: { label: string; url: string }[];
 }
 
-const { title, subtitle, body, icon, links = [] } = Astro.props;
+const { title, subtitle, body, icon, image, imageAlt = '', links = [] } = Astro.props;
 ---
 
-<article class="card">
+<article class:list={["card", { "has-image": image }]}>
   <div class="copy">
     <p class="subtitle">{subtitle}</p>
     <h3 class="title-row">
@@ -26,6 +28,7 @@ const { title, subtitle, body, icon, links = [] } = Astro.props;
       ))}
     </ul>
   )}
+  {image && <img class="shot" src={image} alt={imageAlt} loading="lazy" />}
 </article>
 
 <style>
@@ -38,6 +41,7 @@ const { title, subtitle, body, icon, links = [] } = Astro.props;
     flex-direction: column;
     gap: 0.8rem;
     min-height: 100%;
+    box-sizing: border-box;
   }
 
   .subtitle {
@@ -79,5 +83,35 @@ const { title, subtitle, body, icon, links = [] } = Astro.props;
     display: flex;
     gap: 0.8rem;
     flex-wrap: wrap;
+  }
+
+  .has-image {
+    grid-column: 1 / -1;
+  }
+
+  .shot {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 12px;
+  }
+
+  @media (min-width: 720px) {
+    .has-image {
+      display: grid;
+      grid-template-columns: 1fr minmax(0, 400px);
+      grid-template-rows: auto 1fr;
+      column-gap: 2rem;
+    }
+
+    .has-image .shot {
+      grid-column: 2;
+      grid-row: 1 / 3;
+    }
+
+    .has-image .links {
+      align-content: start;
+    }
   }
 </style>

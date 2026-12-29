@@ -13,7 +13,7 @@ const ventures = (await getCollection('ventures')).sort((a, b) => a.data.order -
   <Section title="Projects" intro="Current products, technical experiments, and other work worth showing off in public.">
     <CardGrid>
       {projects.map((entry) => (
-        <Card title={entry.data.title} icon={entry.data.icon} subtitle={entry.data.status} body={entry.data.summary} links={entry.data.links} />
+        <Card title={entry.data.title} icon={entry.data.icon} subtitle={entry.data.status} body={entry.data.summary} links={entry.data.links} image={entry.data.image} imageAlt={entry.data.imageAlt} />
       ))}
     </CardGrid>
   </Section>

@@ -4,10 +4,13 @@ import { site } from '../data/site';
 interface Props {
   title?: string;
   description?: string;
+  type?: 'website' | 'article';
 }
 
-const { title = site.title, description = site.description } = Astro.props;
+const { title = site.title, description = site.description, type = 'website' } = Astro.props;
 const canonical = new URL(Astro.url.pathname, site.url).toString();
+const ogImage = new URL('/images/og-card.png', site.url).toString();
+const ogAlt = 'Duane Moore, Fun In Space: a dark starfield with a pair of red stars';
 ---
 
 <!doctype html>
@@ -22,6 +25,23 @@ const canonical = new URL(Astro.url.pathname, site.url).toString();
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    <link rel="alternate" type="application/rss+xml" title="Fun In Space" href="/rss.xml" />
+    <link rel="sitemap" href="/sitemap.xml" />
+    <meta property="og:site_name" content={site.title} />
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={ogAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@Duane1024" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={ogAlt} />
   </head>
   <body>
     <div class="shell">

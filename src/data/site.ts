@@ -23,6 +23,13 @@ export const site = {
     blurb:
       'My contributions to the technium: products, platforms, technical organizations, and the systems, tools, and ideas behind them.',
     detail: [
+      'I build systems where new technology meets real-world consequences, from virtual reality and Air Force command-and-control to secure payments and AI-native products. Lately that means an ',
+      { text: 'investment research platform for a hedge fund', href: '/projects/' },
+      ' and ',
+      { text: 'Cantito', href: 'https://cantito.ai/' },
+      ', a language-learning app built on songs, stories, and literature.',
+    ] as Array<string | { text: string; href: string }>,
+    longVersion: [
       'I’ve spent my career at the frontier where new technology meets consequential real-world systems: ',
       {
         text: 'early online collaboration',

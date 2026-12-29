@@ -64,7 +64,7 @@ const tweetTimestampFormatter = new Intl.DateTimeFormat('en-US', {
   <Section title="Featured projects">
     <div class="featured-projects">
       {projects.map((entry) => (
-        <Card title={entry.data.title} icon={entry.data.icon} subtitle={entry.data.status} body={entry.data.summary} links={entry.data.links} />
+        <Card title={entry.data.title} icon={entry.data.icon} subtitle={entry.data.status} body={entry.data.summary} links={entry.data.links} image={entry.data.image} imageAlt={entry.data.imageAlt} />
       ))}
     </div>
   </Section>
