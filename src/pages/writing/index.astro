@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Section from '../../components/Section.astro';
-import { site } from '../../data/site';
+import { recentSubstackPosts } from '../../data/substack';
 import Layout from '../../layouts/Layout.astro';
 
 const posts = (await getCollection('writing'))
@@ -9,8 +9,24 @@ const posts = (await getCollection('writing'))
   .sort((a, b) => b.data.published.valueOf() - a.data.published.valueOf());
 ---
 
-<Layout title="Writing — Duane Moore" description="Archive and writing links for Duane Moore.">
-  <Section title="Writing" intro="Fun in Space posts are being migrated here as first-class content, not buried in some sad export folder.">
+<Layout title="Writing — Duane Moore" description="Duane Moore's supercomputing course, recent essays, and the Fun in Space blog archive.">
+  <Section title="A Supercomputing Primer" intro="A 16-week, self-paced history of supercomputer architecture for working engineers, from the CDC 6600 and Cray-1 to exascale and AI clusters.">
+    <p><a href="/sc-course/">Start the course</a></p>
+  </Section>
+
+  <Section title="Recent essays" intro="Newer writing, on the Atlas Substack.">
+    <div class="posts">
+      {recentSubstackPosts.map((post) => (
+        <article class="post-row">
+          <p class="meta">{post.date}</p>
+          <h3><a href={post.url}>{post.title}</a></h3>
+          <p>{post.summary}</p>
+        </article>
+      ))}
+    </div>
+  </Section>
+
+  <Section title="Fun in Space archive, 2013–2018" intro="The original blog posts, preserved from WordPress.">
     <div class="posts">
       {posts.map((entry) => (
         <article class="post-row">
@@ -20,10 +36,7 @@ const posts = (await getCollection('writing'))
         </article>
       ))}
     </div>
-  </Section>
-
-  <Section title="Elsewhere" intro="Newer writing lives on Substack.">
-    <p><a href={site.social.substack}>Visit duane1024.substack.com</a></p>
+    <p class="feed"><a href="/rss.xml">RSS feed</a></p>
   </Section>
 </Layout>
 

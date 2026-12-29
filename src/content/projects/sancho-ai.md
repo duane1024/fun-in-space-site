@@ -1,7 +1,7 @@
 ---
 title: Sancho AI
 icon: /icons/sites/sancho-ai-card.svg
-summary: An AI assistant product and operating environment focused on practical autonomy, reliable workflows, and the radical idea that assistants should be genuinely useful.
+summary: My always-on AI operator. Sancho handles email, schedules, websites, research, and social from a small cloud box, with sources for its answers and approvals before anything goes out.
 status: Active
 featured: true
 order: 4

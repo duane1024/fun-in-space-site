@@ -7,6 +7,8 @@ const projects = defineCollection({
     title: z.string(),
     icon: z.string().optional(),
     summary: z.string(),
+    image: z.string().optional(),
+    imageAlt: z.string().optional(),
     status: z.string().optional(),
     featured: z.boolean().default(false),
     order: z.number().default(999),

@@ -3,6 +3,7 @@ export const site = {
   description:
     'Fun In Space — Duane Moore on products, systems, software projects, and contributions to the technium.',
   url: 'https://fun-in-space.com',
+  email: 'duane.moore@ieee.org',
   nav: [
     { href: '/', label: 'Home' },
     { href: '/projects/', label: 'Projects' },
@@ -12,7 +13,7 @@ export const site = {
   ],
   social: {
     x: 'https://x.com/Duane1024',
-    substack: 'https://duane1024.substack.com',
+    substack: 'https://atlascdt.substack.com',
     linkedin: 'https://www.linkedin.com/in/duane1024/',
     sancho: 'https://asksancho.ai',
     github: 'https://github.com/duane1024',
@@ -23,6 +24,13 @@ export const site = {
     blurb:
       'My contributions to the technium: products, platforms, technical organizations, and the systems, tools, and ideas behind them.',
     detail: [
+      'I build systems where new technology meets real-world consequences, from virtual reality and Air Force command-and-control to secure payments and AI-native products. Lately that means an ',
+      { text: 'investment research platform for a hedge fund', href: '/projects/' },
+      ' and ',
+      { text: 'Cantito', href: 'https://cantito.ai/' },
+      ', a language-learning app built on songs, stories, and literature.',
+    ] as Array<string | { text: string; href: string }>,
+    longVersion: [
       'I’ve spent my career at the frontier where new technology meets consequential real-world systems: ',
       {
         text: 'early online collaboration',
