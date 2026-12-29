@@ -3,7 +3,6 @@ export const site = {
   description:
     'Fun In Space — Duane Moore on products, systems, software projects, and contributions to the technium.',
   url: 'https://fun-in-space.com',
-  email: 'duane.moore@ieee.org',
   nav: [
     { href: '/', label: 'Home' },
     { href: '/projects/', label: 'Projects' },
